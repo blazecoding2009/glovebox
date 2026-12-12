@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "glovebox")(type "KiCad")(uri "${KIPRJMOD}/lib/glovebox.pretty")(options "")(descr "Glovebox project footprints"))
+)
