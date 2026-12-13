@@ -70,7 +70,12 @@
         }
       },
       "diff_pair_dimensions": [],
-      "drc_exclusions": [],
+      "drc_exclusions": [
+        [
+          "npth_inside_courtyard|124450000|124650000|06ace782-46bc-4418-84ed-bddbe8518b87|1703846e-f399-44c0-9453-a4e9621a8ca5",
+          "J3 peg hole sits over U1, but U1 is on the bottom side and J3 on the top"
+        ]
+      ],
       "meta": {
         "version": 2
       },

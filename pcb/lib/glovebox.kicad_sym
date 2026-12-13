@@ -9,8 +9,8 @@
 		(property "Reference" "U" (at -15.24 34.290000000000006 0) (effects (font (size 1.27 1.27)) (justify left)))
 		(property "Value" "EWM104-BT3040(I2S)" (at 2.54 34.290000000000006 0) (effects (font (size 1.27 1.27)) (justify left)))
 		(property "Footprint" "glovebox:Ebyte_EWM104-BT3040" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Datasheet" "https://www.cdebyte.com/products/EWM104-BT3040(I2S)" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
-		(property "Description" "Ebyte QCC3040 Bluetooth 5.2 audio module, I2S output, AAC/SBC/aptX, built-in charger, external antenna" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Datasheet" "https://www.cdebyte.com/products/EWM104-BT5125(I2S)" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
+		(property "Description" "Ebyte EWM104 Bluetooth audio module: BT5125(I2S) (QCC5125, stereo) or BT3040(I2S) (QCC3040, mono), same pinout, I2S output, built-in charger, external antenna" (at 0 0 0) (effects (font (size 1.27 1.27)) (hide yes)))
 		(symbol "EWM104-BT3040_I2S_0_1"
 			(rectangle (start -15.24 33.02) (end 15.24 -33.02) (stroke (width 0.254) (type default)) (fill (type background)))
 		)
