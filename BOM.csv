@@ -2,6 +2,8 @@ Item,Qty,Designators,Part / value,Footprint,Source,Part number / link,JLC type,P
 PCB,5 (min order),,"glovebox v1, 4 layer, 33 x 30 mm, 1.6 mm",,JLCPCB,production/glovebox-gerbers.zip,,US$8.00,"JLCPCB quote, Dec 2026: 5 boards, default options"
 PCB assembly,5 boards,,"Economic PCBA, all SMD parts, top side only",,JLCPCB,production/glovebox-bom.csv + glovebox-cpl.csv,,US$38.05,"JLCPCB quote, Dec 2026: parts US$13.80 + extended part fees US$12.36 + setup US$8.24 + stencil US$1.55 + SMT US$1.19 + nitrogen reflow US$0.91. U1 is not in the JLC files"
 PCB + assembly total,5 boards,,,,JLCPCB,,,US$46.05,"before shipping; JLCPCB quote, Dec 2026"
+Shipping,1,,"Global Standard Direct Line to Canada, 8-12 business days",,JLCPCB,,,US$1.50,"discounted from US$8.33; UPS is US$24.82 (3-5 business days)"
+JLCPCB order total,5 boards,,"PCB + assembly + shipping",,JLCPCB,,,US$47.55,"before coupons; JLCPCB cart, Dec 2026"
 Bluetooth module (option A),1,U1,"Ebyte EWM104-BT5125(I2S), Qualcomm QCC5125, stereo","13 x 18 mm, 54 stamp holes",Ebyte / AliExpress,https://www.cdebyte.com/products/EWM104-BT5125(I2S),,check the listing,pick A or B; hand solder on the bottom after JLC assembly; ask the seller about AAC
 Bluetooth module (option B),1,U1,"Ebyte EWM104-BT3040(I2S), Qualcomm QCC3040, mono per Ebyte","13 x 18 mm, 54 stamp holes",AliExpress,https://www.aliexpress.com/item/1005009718581631.html,,C$11.78 (listing price seen Dec 2026),pick A or B; same footprint and pins; mono output
 Battery,1,J2,1S LiPo pouch WITH a protection board (most hobby cells have one),,AliExpress / any,,,estimate: a few dollars,solder the leads to J2 (+ to the square pad); the board has no battery protection of its own

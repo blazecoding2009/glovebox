@@ -48,3 +48,27 @@ phone ══ Bluetooth ══► QCC5125 / QCC3040 ── I2S ──► PCM5102A
 ![PCB top](assets/readme/pcb-top.png)
 
 ![PCB bottom](assets/readme/pcb-bottom.png)
+
+## Cost
+
+JLCPCB quote from December 2026, in USD. JLCPCB always makes at least 5 bare boards; you choose how many of them it assembles.
+
+| | 5 assembled | 2 assembled |
+| --- | ---: | ---: |
+| PCB (5 boards made) | $8.00 | $8.00 |
+| Parts | $13.80 | $6.45 |
+| Extended part fees (USB-C, DAC, jack, ESD chip) | $12.36 | $12.36 |
+| Setup | $8.24 | $8.24 |
+| Stencil | $1.55 | $1.55 |
+| Assembly labour | $1.19 | $0.52 |
+| Nitrogen reflow | $0.91 | $0.86 |
+| **Boards + assembly** | **$46.05** | **$37.98** |
+| Per working board | $9.21 | $18.99 |
+
+Most of the cost is fixed (setup, stencil and the extended part fees are $22.15 either way), so 3 more working boards only cost $8.07 more. I'm going with 5: the module is hand soldered on the bottom, so spares are useful.
+
+Shipping to Canada for the 5-board order is **$1.50** with Global Standard Direct Line (8-12 business days, a discount from $8.33), or $24.82 with UPS (3-5 business days). With the cheap shipping the order comes to **$47.55**. My account also had a $6 coupon, which brought it down to $41.55.
+
+![The 5-board order in the JLCPCB cart](assets/readme/jlcpcb-cart.png)
+
+Not in this price: the Bluetooth module (hand soldered), the battery and the 3D-printed case. They're listed in [BOM.csv](BOM.csv).
