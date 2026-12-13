@@ -1,0 +1,44 @@
+Item,Qty,Designators,Part / value,Footprint,Source,Part number / link,JLC type,Price,Notes
+PCB,5 (min order),,"glovebox v1, 4 layer, 33 x 30 mm, 1.6 mm",,JLCPCB,production/glovebox-gerbers.zip,,see JLC quote,upload the gerber zip
+PCB assembly,2+,,"Economic PCBA, all SMD parts, top side only",,JLCPCB,production/glovebox-bom.csv + glovebox-cpl.csv,,see JLC quote,U1 is not in the JLC files
+Bluetooth module (option A),1,U1,"Ebyte EWM104-BT5125(I2S), Qualcomm QCC5125, stereo","13 x 18 mm, 54 stamp holes",Ebyte / AliExpress,https://www.cdebyte.com/products/EWM104-BT5125(I2S),,check the listing,pick A or B; hand solder on the bottom after JLC assembly; ask the seller about AAC
+Bluetooth module (option B),1,U1,"Ebyte EWM104-BT3040(I2S), Qualcomm QCC3040, mono per Ebyte","13 x 18 mm, 54 stamp holes",AliExpress,https://www.aliexpress.com/item/1005009718581631.html,,C$11.78 (listing price seen Dec 2026),pick A or B; same footprint and pins; mono output
+Battery,1,J2,1S LiPo pouch WITH a protection board (most hobby cells have one),,AliExpress / any,,,estimate: a few dollars,solder the leads to J2 (+ to the square pad); the board has no battery protection of its own
+Case,1 set,,box + lid (Onshape: Glovebox case),,3D print,cad/,,,PETG or ASA: PLA can soften in a hot car
+AUX cable,1,,3.5 mm TRS male-male,,any,,,,
+USB-C cable,1,,"USB-A or USB-C to USB-C, from the car's USB port",,any,,,,
+JLC part,1,J1,USB-C (HRO TYPE-C-31-M-12),USB_C_Receptacle_HRO_TYPE-C-31-M-12,JLCPCB / LCSC,C165948 https://jlcpcb.com/partdetail/C165948,Extended (fee),see JLC quote,
+JLC part,2,"R1,R2",5.1k,R_0402_1005Metric,JLCPCB / LCSC,C25905 https://jlcpcb.com/partdetail/C25905,Basic,see JLC quote,
+JLC part,1,D2,ESDA6V1-5SC6,SOT-23-6,JLCPCB / LCSC,C6650 https://jlcpcb.com/partdetail/C6650,Extended (promotional: fee sometimes waived),see JLC quote,VBUS ESD
+JLC part,5,"C1,C4,C6,C13,C14",10u,C_0603_1608Metric,JLCPCB / LCSC,C19702 https://jlcpcb.com/partdetail/C19702,Basic,see JLC quote,
+JLC part,3,"D1,D5,D6",B5819W (B5819W SL),D_SOD-123,JLCPCB / LCSC,C8598 https://jlcpcb.com/partdetail/C8598,Basic,see JLC quote,
+Solder jumper,1,JP1,AUTO/ON,SolderJumper-3_P1.3mm_Bridged12_RoundedPad1.0x1.5mm,PCB copper,,,,1-2 bridged by a trace = AUTO; cut it and bridge 2-3 with solder = always ON
+JLC part,2,"R7,R13",10k,R_0402_1005Metric,JLCPCB / LCSC,C25744 https://jlcpcb.com/partdetail/C25744,Basic,see JLC quote,
+JLC part,1,R8,1M,R_0402_1005Metric,JLCPCB / LCSC,C26083 https://jlcpcb.com/partdetail/C26083,Basic,see JLC quote,
+JLC part,1,Q2,AO3400A,SOT-23,JLCPCB / LCSC,C20917 https://jlcpcb.com/partdetail/C20917,Basic,see JLC quote,
+JLC part,2,"R9,R11",100k,R_0402_1005Metric,JLCPCB / LCSC,C25741 https://jlcpcb.com/partdetail/C25741,Basic,see JLC quote,
+JLC part,1,Q1,AO3401A,SOT-23,JLCPCB / LCSC,C15127 https://jlcpcb.com/partdetail/C15127,Basic,see JLC quote,
+JLC part,1,C5,22u,C_0603_1608Metric,JLCPCB / LCSC,C59461 https://jlcpcb.com/partdetail/C59461,Basic,see JLC quote,
+JLC part,5,"C7,C10,C15,C16,C17",100n,C_0402_1005Metric,JLCPCB / LCSC,C1525 https://jlcpcb.com/partdetail/C1525,Basic,see JLC quote,
+JLC part,4,"C8,C12,C20,C21",1u,C_0402_1005Metric,JLCPCB / LCSC,C52923 https://jlcpcb.com/partdetail/C52923,Basic,see JLC quote,
+JLC part,1,C9,4.7u,C_0603_1608Metric,JLCPCB / LCSC,C19666 https://jlcpcb.com/partdetail/C19666,Basic,see JLC quote,
+JLC part,1,SW2,PWR (TS-1187A-B-A-B),SW_Push_1P1T_XKB_TS-1187A,JLCPCB / LCSC,C318884 https://jlcpcb.com/partdetail/C318884,Basic,see JLC quote,
+JLC part,5,"R10,R12,R16,R14,R15",1k,R_0402_1005Metric,JLCPCB / LCSC,C11702 https://jlcpcb.com/partdetail/C11702,Basic,see JLC quote,
+JLC part,1,D3,white (KT-0603W),LED_0603_1608Metric,JLCPCB / LCSC,C2290 https://jlcpcb.com/partdetail/C2290,Basic,see JLC quote,
+JLC part,1,D4,red (KT-0603R),LED_0603_1608Metric,JLCPCB / LCSC,C2286 https://jlcpcb.com/partdetail/C2286,Basic,see JLC quote,
+JLC part,2,"R17,R19",0,R_0402_1005Metric,JLCPCB / LCSC,C17168 https://jlcpcb.com/partdetail/C17168,Basic,see JLC quote,
+Not fitted,1,C24,antenna match (only if tuning),C_0402_1005Metric,,,,,"match, not fitted"
+Not fitted,1,C25,antenna match (only if tuning),C_0402_1005Metric,,,,,"match, not fitted"
+PCB antenna,1,AE1,2.4 GHz PCB antenna,TI_SWRA117D_2.4GHz_Left_Keepout,PCB copper,https://www.ti.com/lit/an/swra117d/swra117d.pdf,,,"part of the board, nothing to buy; R19 feeds it"
+Not fitted,1,J4,u.FL connector (only for an external antenna),U.FL_Hirose_U.FL-R-SMT-1_Vertical,,,,,"u.FL (LCSC C88374), not fitted: solder on for an external antenna and remove R19"
+Test pad,1,TP1,GND,TestPoint_Pad_1.0x1.0mm,PCB copper,,,,"bare pad, nothing to buy"
+Test pad,1,TP2,BT_RST,TestPoint_Pad_1.0x1.0mm,PCB copper,,,,"bare pad, nothing to buy"
+Test pad,1,TP3,PAIR_3040,TestPoint_Pad_1.0x1.0mm,PCB copper,,,,"bare pad, nothing to buy"
+Test pad,1,TP4,1V8,TestPoint_Pad_1.0x1.0mm,PCB copper,,,,"bare pad, nothing to buy"
+Test pad,1,TP5,PAIR_5125,TestPoint_Pad_1.0x1.0mm,PCB copper,,,,"bare pad, nothing to buy"
+JLC part,1,U4,XC6206P332MR (XC6206P332MR-G),SOT-23-3,JLCPCB / LCSC,C5446 https://jlcpcb.com/partdetail/C5446,Basic,see JLC quote,
+JLC part,1,R18,10,R_0402_1005Metric,JLCPCB / LCSC,C25077 https://jlcpcb.com/partdetail/C25077,Basic,see JLC quote,
+JLC part,1,U5,PCM5102A (PCM5102APWR),TSSOP-20_4.4x6.5mm_P0.65mm,JLCPCB / LCSC,C107671 https://jlcpcb.com/partdetail/C107671,Extended (fee),see JLC quote,
+JLC part,2,"C18,C19",2.2u,C_0402_1005Metric,JLCPCB / LCSC,C12530 https://jlcpcb.com/partdetail/C12530,Basic,see JLC quote,
+JLC part,2,"C22,C23",1n,C_0402_1005Metric,JLCPCB / LCSC,C1523 https://jlcpcb.com/partdetail/C1523,Basic,see JLC quote,
+JLC part,1,J3,AUX out (PJ-320D-4A),Jack_3.5mm_KoreanHropartsElec_PJ-320D-4A_Horizontal,JLCPCB / LCSC,C95562 https://jlcpcb.com/partdetail/C95562,Extended (fee),see JLC quote,
