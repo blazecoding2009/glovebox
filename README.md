@@ -71,4 +71,27 @@ Shipping to Canada for the 5-board order is **$1.50** with Global Standard Direc
 
 ![The 5-board order in the JLCPCB cart](assets/readme/jlcpcb-cart.png)
 
-Not in this price: the Bluetooth module (hand soldered), the battery and the 3D-printed case. They're listed in [BOM.csv](BOM.csv).
+### Total
+
+The Bluetooth module comes from AliExpress, so here's everything together for one working glovebox. CAD at 1.438 CAD per USD (December 2026):
+
+| | USD | CAD |
+| --- | ---: | ---: |
+| JLCPCB: 5 boards, 5 assembled | $46.05 | $66.22 |
+| JLCPCB shipping (Global Standard) | $1.50 | $2.16 |
+| Bluetooth module: EWM104-BT5125(I2S), AliExpress, free shipping | $9.73 | $13.99 |
+| **Total** | **$57.28** | **$82.37** |
+
+That's before sales tax and import fees (and before my $6 JLCPCB coupon, which brings it to about US$51.28 / C$73.74). The other 4 boards are already assembled, so each extra glovebox is just another module (C$13.99).
+
+Not included:
+
+- **Case:** I'm printing the box and lid myself on my own 3D printer, so it's only a little filament.
+- **Battery:** optional, because the car's USB powers the board.
+- **Cables:** an AUX cable and a USB cable, which most people already have.
+
+Everything is listed in [BOM.csv](BOM.csv).
+
+## Firmware
+
+No firmware or code is needed on my side. There's no microcontroller on the board, and the Bluetooth module's stock firmware should handle everything: pairing, reconnecting to the phone, the audio codecs, the I2S output to the DAC and the battery charger. If the first board shows a setting needs changing (like the device name or auto-reconnect), the module can be configured over the USB-C port with Qualcomm's configuration tool, which is still not code.
